@@ -1,17 +1,25 @@
-# Python artifacts
+# ── Python ──
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
 .DS_Store
 
-# Large model files (download from HuggingFace)
+# ── 外部大文件（需自行下载，见 README）──
+cti_reranker_final/
 cti_model_20k_finetuned/
-
-# External data (download separately)
 attack-pattern/
 TRAM/
 D_BEDR.npz
 checkpoints/
 
-# Sensitive config
+# ── 敏感配置 ──
 .env
+
+# ── 运行日志 ──
+logs/*.log
+
+# ── 临时文件 ──
+*.tmp
+*.bak

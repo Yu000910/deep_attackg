@@ -1,0 +1,21 @@
+{
+  "n_reports": 1002,
+  "fn": {
+    "Logic Rejection (exact in pool)": 1047,
+    "Coverage Failure": 1962,
+    "Logic Rejection (hier. in pool)": 615
+  },
+  "fp": {
+    "Granularity-Coarse": 810,
+    "Unrelated": 4184,
+    "Sibling Confusion": 499,
+    "Granularity-Fine": 784
+  },
+  "pool_s2": 79.17764471057885,
+  "pool_s3": 12.86427145708583,
+  "tp_m2": 7660,
+  "tp_m3": 6613,
+  "dropped_tp": 1047,
+  "filtered_fp": 65399,
+  "kept_fp": 6277
+}
